@@ -20,7 +20,7 @@ The analysis includes data cleaning, exploratory data analysis, feature selectio
 
 - `flight_delay_analysis.ipynb` – Main Jupyter notebook containing the analysis.
 - `data/` – Monthly BTS datasets (`01-2025.csv` … `12-2025.csv`).
-- `random_forest_*.csv` – Saved model outputs (feature importance, predictions, and test results).
+- `output/` – Saved results: the decision tree figure (`decision_tree_depth5.png`) and Random Forest outputs (`random_forest_*.csv`: feature importance, predictions, and test results). Created by the notebook when it runs.
 - `README.md` – Project description.
 
 ## Group Members
